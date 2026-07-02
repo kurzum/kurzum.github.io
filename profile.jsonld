@@ -16,14 +16,22 @@
       ],
       "name": "Sebastian Hellmann",
       "nick": "Wolf",
-      "homepage": "https://kurzum.github.io/",
+      "homepage": "https://aksw.org/SebastianHellmann.html",
       "img": "https://ldapweb.aksw.org/pic/e74e1b3e-27fe-102c-8214-2b7a227749ab",
       "owl:sameAs": [
-        "https://dbpedians.dbpedia.org/id/kurzum#me",
-        "https://dblp.org/pid/47/2811"
+        "https://dbpedians.dbpedia.org/id/kurzum#me"
       ],
-      "foaf:account": [
-        "https://github.com/kurzum"
+      "candidateLinks": [
+        "http://aksw.org/SebastianHellmann",
+        "https://dblp.org/pid/47/2811",
+        "https://orcid.org/0000-0001-6006-5103",
+        "http://www.wikidata.org/entity/Q39429171",
+        "https://global.dbpedia.org/id/3eGWH",
+        "https://github.com/kurzum",
+        "https://de.linkedin.com/in/kurzum",
+        "https://www.researchgate.net/profile/Sebastian-Hellmann",
+        "https://scholar.google.com/citations?user=caLrIhoAAAAJ",
+        "https://www.semanticscholar.org/author/Sebastian-Hellmann/2024066"
       ],
       "workplaceHomepage": "https://infai.org/"
     }
