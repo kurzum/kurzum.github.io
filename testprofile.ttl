@@ -1,0 +1,18 @@
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dbpedians: <https://dbpedians.dbpedia.org/v/> .
+
+<> a foaf:PersonalProfileDocument ;
+    foaf:maker <#me> ;
+    foaf:primaryTopic <#me> ;
+    dcterms:license <https://dalicc.net/licenselibrary/CC-BY-4.0> .
+
+<#me> a dbo:DBpedian, foaf:Person ;
+    foaf:name "Tester" ;
+    foaf:nick "Testy" ;
+    owl:sameAs <https://dbpedians.dbpedia.org/id/tester#me> ;
+    dbpedians:candidateLinks
+        <https://orcid.org/9999-9999-9999-9999> ,
+        <http://www.wikidata.org/entity/Q999999999999999999999> .
