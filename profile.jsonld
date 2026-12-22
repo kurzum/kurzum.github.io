@@ -1,5 +1,5 @@
 {
-  "@context": "https://kurzum.github.io/dbpedians/context.json",
+  "@context": "https://dbpedians-gh.dbpedia.io/v/context.json",
   "@graph": [
     {
       "@id": "https://kurzum.github.io/profile.jsonld",
@@ -21,7 +21,7 @@
       "owl:sameAs": [
         "https://dbpedians.dbpedia.org/id/kurzum#me"
       ],
-      "candidateLinks": [
+      "rdfs:seeAlso": [
         "http://aksw.org/SebastianHellmann",
         "https://dblp.org/pid/47/2811",
         "https://orcid.org/0000-0001-6006-5103",
